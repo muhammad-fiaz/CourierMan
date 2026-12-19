@@ -15,6 +15,7 @@
  <a href="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/release-publish.yml"><img src="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/release-publish.yml/badge.svg" alt="Release"></a>
  <a href="https://github.com/muhammad-fiaz/CourierMan/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/CourierMan?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
  <a href="https://hits.sh/muhammad-fiaz/CourierMan/"><img src="https://hits.sh/muhammad-fiaz/CourierMan.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
  <p><em>A modern, native, offline-first API platform for desktop engineers.</em></p>
 
@@ -22,7 +23,6 @@
  <a href="DEVELOPMENT.md">Development</a> |
  <a href="SECURITY.md">Security</a> |
  <a href="CONTRIBUTING.md">Contributing</a></b>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 </div>
 
 # CourierMan
