@@ -1,29 +1,28 @@
 <div align="center">
-  <img src="resources/images/logo_full.png" alt="CourierMan logo" width="400" />
+ <img src="resources/images/logo_full.png" alt="CourierMan logo" width="400" />
 
-  <a href="https://muhammad-fiaz.github.io/CourierMan/"><img src="https://img.shields.io/badge/docs-muhammad--fiaz.github.io-blue" alt="Documentation"></a>
-  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-26-blue.svg?logo=cplusplus" alt="C++26"></a>
-  <a href="https://www.qt.io/"><img src="https://img.shields.io/badge/Qt-6.10%2B-41cd52.svg?logo=qt" alt="Qt 6"></a>
-  <a href="https://xmake.io/"><img src="https://img.shields.io/badge/build-xmake-2f74c0.svg" alt="xmake"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan"><img src="https://img.shields.io/github/stars/muhammad-fiaz/CourierMan" alt="GitHub stars"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan/issues"><img src="https://img.shields.io/github/issues/muhammad-fiaz/CourierMan" alt="GitHub issues"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan/pulls"><img src="https://img.shields.io/github/issues-pr/muhammad-fiaz/CourierMan" alt="GitHub pull requests"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan"><img src="https://img.shields.io/github/last-commit/muhammad-fiaz/CourierMan" alt="GitHub last commit"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan"><img src="https://img.shields.io/github/license/muhammad-fiaz/CourierMan" alt="License"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/ci-build-test.yml"><img src="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/ci-build-test.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
-  <a href="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/release-publish.yml"><img src="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/release-publish.yml/badge.svg" alt="Release"></a>
-  <a href="https://github.com/muhammad-fiaz/CourierMan/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/CourierMan?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-  <a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-  <a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
-  <a href="https://hits.sh/muhammad-fiaz/CourierMan/"><img src="https://hits.sh/muhammad-fiaz/CourierMan.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+ <a href="https://muhammad-fiaz.github.io/CourierMan/"><img src="https://img.shields.io/badge/docs-muhammad--fiaz.github.io-blue" alt="Documentation"></a>
+ <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-26-blue.svg?logo=cplusplus" alt="C++26"></a>
+ <a href="https://www.qt.io/"><img src="https://img.shields.io/badge/Qt-6.10%2B-41cd52.svg?logo=qt" alt="Qt 6"></a>
+ <a href="https://xmake.io/"><img src="https://img.shields.io/badge/build-xmake-2f74c0.svg" alt="xmake"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan"><img src="https://img.shields.io/github/stars/muhammad-fiaz/CourierMan" alt="GitHub stars"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan/issues"><img src="https://img.shields.io/github/issues/muhammad-fiaz/CourierMan" alt="GitHub issues"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan/pulls"><img src="https://img.shields.io/github/issues-pr/muhammad-fiaz/CourierMan" alt="GitHub pull requests"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan"><img src="https://img.shields.io/github/last-commit/muhammad-fiaz/CourierMan" alt="GitHub last commit"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan"><img src="https://img.shields.io/github/license/muhammad-fiaz/CourierMan" alt="License"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/ci-build-test.yml"><img src="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/ci-build-test.yml/badge.svg" alt="CI"></a>
+ <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
+ <a href="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/release-publish.yml"><img src="https://github.com/muhammad-fiaz/CourierMan/actions/workflows/release-publish.yml/badge.svg" alt="Release"></a>
+ <a href="https://github.com/muhammad-fiaz/CourierMan/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/CourierMan?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
+ <a href="https://hits.sh/muhammad-fiaz/CourierMan/"><img src="https://hits.sh/muhammad-fiaz/CourierMan.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
 
-  <p><em>A modern, native, offline-first API platform for desktop engineers.</em></p>
+ <p><em>A modern, native, offline-first API platform for desktop engineers.</em></p>
 
-  <b><a href="https://muhammad-fiaz.github.io/CourierMan/">Website</a> |
-  <a href="DEVELOPMENT.md">Development</a> |
-  <a href="SECURITY.md">Security</a> |
-  <a href="CONTRIBUTING.md">Contributing</a></b>
+ <b><a href="https://muhammad-fiaz.github.io/CourierMan/">Website</a> |
+ <a href="DEVELOPMENT.md">Development</a> |
+ <a href="SECURITY.md">Security</a> |
+ <a href="CONTRIBUTING.md">Contributing</a></b>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 </div>
 
 # CourierMan
@@ -66,8 +65,8 @@ CourierMan is designed around these modules:
 - Request bodies: JSON, XML, form data, multipart, binary, GraphQL, and SOAP.
 - Response viewers: pretty JSON/XML/HTML, images, PDFs, raw, hex, and diffs.
 - Code generation for C, C++, C#, Java, Kotlin, Swift, Rust, Go, Python,
-  JavaScript, TypeScript, Node.js, PHP, Ruby, Dart, Zig, Shell, Objective-C,
-  Perl, R, Wget, HTTPie, and cURL.
+ JavaScript, TypeScript, Node.js, PHP, Ruby, Dart, Zig, Shell, Objective-C,
+ Perl, R, Wget, HTTPie, and cURL.
 - JavaScript pre-request and test scripting with `pm.test()` compatibility.
 - Desktop runner and planned native headless CLI runner.
 - AI providers: OpenAI, Gemini, Claude, Ollama, and llama.cpp.
@@ -95,8 +94,6 @@ CourierMan is authored and maintained by Muhammad Fiaz.
 | GitHub | [@muhammad-fiaz](https://github.com/muhammad-fiaz) |
 | Website | [muhammadfiaz.com](https://muhammadfiaz.com) |
 | Project Site | [CourierMan documentation](https://muhammad-fiaz.github.io/CourierMan/) |
-| Sponsorship | [pay.muhammadfiaz.com](https://pay.muhammadfiaz.com) |
-| GitHub Sponsors | [github.com/sponsors/muhammad-fiaz](https://github.com/sponsors/muhammad-fiaz) |
 | Email | [contact@muhammadfiaz.com](mailto:contact@muhammadfiaz.com) |
 
 ## Repository Architecture
@@ -115,3 +112,7 @@ composition rather than business logic.
 ## License
 
 CourierMan is GPL v3 licensed. Copyright 2026 Muhammad Fiaz.
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
